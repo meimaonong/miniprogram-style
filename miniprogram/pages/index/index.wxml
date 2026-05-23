@@ -1,28 +1,23 @@
 <!--index.wxml-->
-<navigation-bar title="Weixin" back="{{false}}" color="black" background="#FFF"></navigation-bar>
+<navigation-bar title="导航" back="{{false}}" color="black" background="#FFF"></navigation-bar>
+
 <scroll-view class="scrollarea" scroll-y type="list">
-  <view class="container">
-    <view class="userinfo">
-      <block wx:if="{{canIUseNicknameComp && !hasUserInfo}}">
-        <button class="avatar-wrapper" open-type="chooseAvatar" bind:chooseavatar="onChooseAvatar">
-          <image class="avatar" src="{{userInfo.avatarUrl}}"></image>
-        </button>
-        <view class="nickname-wrapper">
-          <text class="nickname-label">昵称</text>
-          <input type="nickname" class="nickname-input" placeholder="请输入昵称" bind:change="onInputChange" />
-        </view>
-      </block>
-      <block wx:elif="{{!hasUserInfo}}">
-        <button wx:if="{{canIUseGetUserProfile}}" bindtap="getUserProfile"> 获取头像昵称 </button>
-        <view wx:else> 请使用2.10.4及以上版本基础库 </view>
-      </block>
-      <block wx:else>
-        <image bindtap="bindViewTap" class="userinfo-avatar" src="{{userInfo.avatarUrl}}" mode="cover"></image>
-        <text class="userinfo-nickname">{{userInfo.nickName}}</text>
-      </block>
+ 
+  <view class="nav-list">
+     <view class="container" style="padding: 48rpx;">
+      <t-button theme="primary" size="large">TDesign 按钮</t-button>
     </view>
-    <view class="usermotto">
-      <text class="user-motto">{{motto}}</text>
+    <view class="nav-item" bindtap="navigateToTabWeui">
+      <view class="nav-icon">
+        <text class="icon-text">📱</text>
+      </view>
+      <view class="nav-content">
+        <text class="nav-title">WeUI 组件示例</text>
+        <text class="nav-desc">浏览 WeUI 组件展示页面</text>
+      </view>
+      <view class="nav-arrow">
+        <text class="arrow-text">›</text>
+      </view>
     </view>
   </view>
 </scroll-view>

@@ -1,0 +1,12 @@
+<navigation-bar title="{{title}}" back="{{true}}" color="black" background="#FFF"></navigation-bar>
+<mp-tabs tabs="{{tabs}}" tab-class="tab-class" active-class="tab-selected" swiper-class="weui-tabs-swiper" bindchange="tabChange" active-tab="{{activeTab}}">
+  <view slot="tab-content-0" class="tab-content-w">
+    内容 1
+  </view>
+  <view slot="tab-content-1" class="tab-content-w">
+    内容 2
+  </view>
+  <view slot="tab-content-2" class="tab-content-w">
+    内容 3
+  </view>
+</mp-tabs>
